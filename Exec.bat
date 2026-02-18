@@ -1,0 +1,2 @@
+python Gerador_Assinatura.py
+pause
